@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For Remi 🤍</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+        font-family: 'Segoe UI', sans-serif;
+    }
+
+    body{
+        min-height:100vh;
+        background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+        display:flex;
+        align-items:center;
+        justify-content:center;
+        padding:20px;
+        color:#fff;
+    }
+
+    .card{
+        max-width:700px;
+        background: rgba(255,255,255,0.08);
+        backdrop-filter: blur(12px);
+        border-radius:20px;
+        padding:30px;
+        box-shadow:0 20px 40px rgba(0,0,0,0.3);
+        text-align:center;
+        animation: fadeIn 1.2s ease;
+    }
+
+    h1{
+        font-weight:500;
+        letter-spacing:1px;
+        margin-bottom:10px;
+    }
+
+    .subtitle{
+        opacity:0.8;
+        font-size:14px;
+        margin-bottom:25px;
+    }
+
+    button{
+        padding:12px 28px;
+        border:none;
+        border-radius:30px;
+        background:#ffffff;
+        color:#2c5364;
+        font-size:15px;
+        cursor:pointer;
+        transition:0.3s;
+    }
+
+    button:hover{
+        transform:scale(1.05);
+        background:#f1f1f1;
+    }
+
+    .letter{
+        margin-top:30px;
+        text-align:left;
+        line-height:1.7;
+        font-size:15px;
+        display:none;
+        white-space:pre-line;
+        animation: slideUp 0.8s ease;
+    }
+
+    .signature{
+        margin-top:25px;
+        text-align:right;
+        font-style:italic;
+        opacity:0.85;
+    }
+
+    @keyframes fadeIn{
+        from{opacity:0; transform:scale(0.95);}
+        to{opacity:1; transform:scale(1);}
+    }
+
+    @keyframes slideUp{
+        from{opacity:0; transform:translateY(20px);}
+        to{opacity:1; transform:translateY(0);}
+    }
+</style>
+</head>
+
+<body>
+
+<div class="card">
+    <h1>Hey my dear 🎀</h1>
+    <div class="subtitle">11:59 PM • 31 December • A piece of my heart</div>
+
+    <button onclick="toggleLetter()">Click to read 🤍</button>
+
+    <div class="letter" id="letter">
+Hey myyyyy dear 🎀
+
+১১:৫৯ PM, ৩১ ডিসেম্বর — ২০২৫-এর শেষ মিনিটটা তোকে দিলাম।
+I don’t know if this message will make you smile or think deeply, but I just want to be honest.
+
+তুই আমার কাছে শুধু একটা নাম না, Reman।
+You’re a whole chapter of my life — a story I keep writing every single day.
+আমার সকাল, রাত, হাসি, নীরবতা — সবকিছুর সঙ্গে তুই জড়িয়ে আছিস।
+
+৩১ ডিসেম্বর মানেই পুরো বছরের হিসাব।
+আর আমি ভাবি, তুই না থাকলে এই বছরটা কীভাবে পার করতাম?
+You weren’t just a friend, you were my strength.
+
+কিন্তু এই বছরের মাঝখানে এমন একটা সময়ও ছিল…
+যখন আমরা ঝগড়া করেছিলাম।
+And honestly, that phase hurt me more than I ever showed.
+
+Still, I stayed.
+Because losing you felt scarier than the pain itself.
+
+২০১৮ থেকে শুরু হওয়া এই bond আজ friendship-এর থেকেও অনেক বড়।
+There are days when I can’t even sleep without talking to you.
+
+এই বছরে আমরা ঘুরেছি, হেসেছি, ছবি তুলেছি —
+those moments aren’t just photos, they’re emotions.
+
+১১:৫৯ PM, 31st December —
+you’re my last thought of 2025
+and my first feeling of 2026.
+
+Happy New Year 💫  
+My dear bsf 🎀  
+My comfort person 🤍  
+
+Never forget that.  
+Never forget me 🤍
+    <div class="signature">
+        — Yours, always 🤍
+    </div>
+    </div>
+</div>
+
+<script>
+function toggleLetter(){
+    const letter = document.getElementById("letter");
+    letter.style.display = letter.style.display === "block" ? "none" : "block";
+}
+</script>
+
+</body>
+</html>
